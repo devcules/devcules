@@ -4,7 +4,7 @@ go 1.27
 
 require (
 	github.com/arran4/golang-ical v0.3.8
-	github.com/coder/websocket v1.8.15
+	github.com/coder/websocket v1.8.16
 	github.com/creack/pty v1.1.24
 	github.com/go-webauthn/webauthn v0.18.2
 	github.com/teambition/rrule-go v1.8.2

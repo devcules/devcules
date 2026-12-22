@@ -5,7 +5,7 @@
 # M1.2 web stage. Node builds the PWA into internal/web/dist, which
 # the Go stage embeds; web/ depends on nothing else in the repo.
 # node:24-bookworm-slim, matching the Node version CI tests with.
-FROM node:24-bookworm-slim@sha256:be8204d4bd327363357f532187b752ff62759c31bedf98e9e18fc08c9cbd605c AS web
+FROM node:25-bookworm-slim@sha256:81db02c4b671288a03915da9534dbd54f96d0e7c24d80ccc54f5b36b2e684370 AS web
 WORKDIR /web
 COPY web/package.json web/package-lock.json ./
 RUN npm ci --no-audit --no-fund
